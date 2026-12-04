@@ -138,12 +138,14 @@ APPS = [
          tag="12 bug games in one app, and 50 pixel bugs to collect.",
          about="Bug Hunt, Beetle Sumo, Swarm Wars, Web Snare, Dragonfly Dash, Hive Merge, Mantis Beat, Garden "
                "Defense, Glow Match, Bug Cards, Garden Grid and Bug Barricade, all in one garden. Collect 50 pixel "
-               "bugs that rank up and glow as you play, and play any game with a friend on the same Wi-Fi.",
+               "bugs that rank up and glow as you play, and play any game with a friend on the same Wi-Fi. "
+               "Dragonfly Dash is now a bug shooter: fly up through five gardens, upgrade your weapons with nectar "
+               "and beat giant bosses like the Hornet Queen and the Storm Moth.",
          example="After dinner, Kai and Ava are on the same Wi-Fi. They flick their beetles across a leaf in Beetle "
                  "Sumo, then hide bugs in three garden areas for a round of Bug Hunt. Kai's beetle ranks up and "
                  "starts to glow.",
-         tryit=["Play a few of the 12 games", "Open a bug pack and rank up a bug",
-                "Play a game with a friend on the same Wi-Fi"],
+         tryit=["Play a few of the 12 games", "Fly Dragonfly Dash and beat the Hornet Queen",
+                "Open a bug pack and rank up a bug", "Play a game with a friend on the same Wi-Fi"],
          note="Kid-friendly. Free to play: gem packs are optional, and watching an ad is always "
               "your choice."),
 ]
