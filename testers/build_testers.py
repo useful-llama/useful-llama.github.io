@@ -133,18 +133,18 @@ APPS = [
                 "Tell me if any grade feels unfair"],
          note="No ads, no accounts, no purchases and no internet needed."),
     dict(slug="antagonists", name="Antagonists: Bug Battles", pkg="com.usefulllama.antagonists", nav="Antagonists",
-         ready=False, soon="It isn't open to testers yet. This card will show the tester buttons once it is.",
+         ready=True,  # closed test approved by Google 6 Dec 2026 (0.9.11), testers from the shared tester group
          kind="Game",
-         tag="12 bug games in one app, and 50 pixel bugs to collect.",
+         tag="12 bug games in one app, and 100 bugs to collect.",
          about="Bug Hunt, Beetle Sumo, Swarm Wars, Web Snare, Dragonfly Dash, Hive Merge, Mantis Beat, Garden "
-               "Defense, Glow Match, Bug Cards, Garden Grid and Bug Barricade, all in one garden. Collect 50 pixel "
-               "bugs that rank up and glow as you play, and play any game with a friend on the same Wi-Fi. "
-               "Dragonfly Dash is now a bug shooter: fly up through five gardens, upgrade your weapons with nectar "
-               "and beat giant bosses like the Hornet Queen and the Storm Moth.",
+               "Defense, Glow Match, Bug Cards, Garden Grid and Bug Barricade, all in one garden. Collect 100 bugs, "
+               "from real insects like the Goliath Beetle and the Blue Morpho to a few very silly ones, and rank them "
+               "up to 99. In Garden Grid, the card duel, each bug has a painted card that levels up from 1 to 99 and "
+               "then S, against twenty computer rivals or a friend on the same Wi-Fi.",
          example="After dinner, Kai and Ava are on the same Wi-Fi. They flick their beetles across a leaf in Beetle "
-                 "Sumo, then hide bugs in three garden areas for a round of Bug Hunt. Kai's beetle ranks up and "
-                 "starts to glow.",
-         tryit=["Play a few of the 12 games", "Fly Dragonfly Dash and beat the Hornet Queen",
+                 "Sumo, then play a round of Garden Grid for cards. Ava wins Kai's Goliath Beetle card, so he takes "
+                 "on the computer rivals to rank up and win it back.",
+         tryit=["Play a few of the 12 games", "Play Garden Grid and win a rival's card",
                 "Open a bug pack and rank up a bug", "Play a game with a friend on the same Wi-Fi"],
          note="Kid-friendly. Free to play: gem packs are optional, and watching an ad is always "
               "your choice."),
