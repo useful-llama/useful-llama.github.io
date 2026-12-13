@@ -132,7 +132,7 @@ APPS = [
          tryit=["Trace a few letters and numbers", "Switch to Spanish or a harder handwriting level",
                 "Tell me if any grade feels unfair"],
          note="No ads, no accounts, no purchases and no internet needed."),
-    dict(slug="antagonists", name="Antagonists: Bug Battles", pkg="com.usefulllama.antagonists", nav="Antagonists",
+    dict(slug="antagonists", name="Antagonists", pkg="com.usefulllama.antagonists", nav="Antagonists",
          ready=True,  # closed test approved by Google 6 Dec 2026 (0.9.11), testers from the shared tester group
          kind="Game",
          tag="12 bug games in one app, and 100 bugs to collect.",
