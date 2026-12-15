@@ -148,6 +148,21 @@ APPS = [
                 "Open a bug pack and rank up a bug", "Play a game with a friend on the same Wi-Fi"],
          note="Kid-friendly. Free to play: gem packs are optional, and watching an ad is always "
               "your choice."),
+    dict(slug="dawn-of-liberation", name="Dawn of Liberation", pkg="com.usefulllama.dawnofliberation",
+         nav="Dawn of Liberation",
+         ready=True,  # Joey 15 Dec 2026 "Live now": 0.26 sent to Google 14 Dec; testers from the shared tester group
+         kind="Game",
+         tag="Command the Allies from 1939 to 1945, and learn what really happened.",
+         about="A real-time strategy game built for phones. Build a base, dig for supplies, train infantry and "
+               "tanks, and fight 25 real battles of the Second World War, from Dunkirk and El Alamein to Omaha "
+               "Beach, Bastogne and Okinawa. Every battle opens with a spoken briefing and ends with What Really "
+               "Happened: the true story and a short quiz. Skirmish against the computer, or play friends on the "
+               "same Wi-Fi or over the internet.",
+         example="On the train home, Sam plays Arras: sends the Matilda tanks into the flank of a panzer division, then "
+                 "reads what really happened and gets every quiz question right.",
+         tryit=["Play the first two missions", "Try a small skirmish",
+                "Tell me if tapping and dragging your troops ever feels awkward"],
+         note="The first two missions and skirmish are free; one purchase opens the full war. No ads."),
 ]
 
 
