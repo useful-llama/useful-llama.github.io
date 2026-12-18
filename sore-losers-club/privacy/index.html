@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sore Losers Club privacy policy</title>
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header><a class="brand" href="../../">Useful Llamita</a></header>
+<main>
+<h1>Sore Losers Club — Privacy Policy</h1>
+<p>Version 1.0. Effective date: 18 December 2026.</p>
+<p>Sore Losers Club is a card game provided by Useful Llamita, an individual developer in Australia. In this policy, “we” means Useful Llamita. Privacy and support contact: <a href="mailto:useful.llamita@gmail.com">useful.llamita@gmail.com</a>.</p>
+<p>This policy explains how Sore Losers Club handles information. The game is meant for players aged 18 and over.</p>
+
+<h2>Your game on your phone</h2>
+<p>The game keeps a small save in its own private storage on your phone: which animals you like to invite to the table, how many matches you have played and won in each game, how each animal has got on with you (how often you met, who finished ahead and how sore they still are), the house rules you have switched on or off, your nickname and the animal you play as with friends, whether you have allowed internet play, and your sound settings. No account is needed and we do not run a server that stores your game. The game does not ask for your contacts, photos, microphone, camera or location. “Start again” on the guest list forgets your record, grudges and guests.</p>
+
+<h2>The chat box</h2>
+<p>You can talk to the animals at the table with ready-made lines or by typing. Everything you type is handled on your phone by the game itself and is never sent to us or anyone else. Friends at your table only ever see the ready-made lines, never what you type.</p>
+
+<h2>Playing with friends on the same Wi-Fi</h2>
+<p>When you host or join a table on the same Wi-Fi, the phones talk to each other directly over that local network; nothing goes through the internet or to us. To let other phones find the table, the host announces the table on the local network. During the match the phones exchange only what the game needs: each player’s nickname and animal, the ready-made chat lines, each move and the result. Your cards are only sent to your own phone. Anyone else on the same Wi-Fi network running the game could see a table you host, so choose a nickname you are happy to show. Nicknames are filtered for rude words. Same-Wi-Fi play is not encrypted, so use it only on a network you trust.</p>
+
+<h2>Playing with friends over the internet (only if you turn it on)</h2>
+<p>Internet play is off until you choose “Go online” in the game, and you can turn it off again. To introduce two phones, the game uses Google Firebase (Authentication and Realtime Database, stored in Singapore):</p>
+<ul>
+<li>The host’s phone signs in with a throwaway anonymous sign-in (no name, email or phone number) and writes a short table code with the game’s name and whether the table is open.</li>
+<li>A friend who types the code writes a request to join, and the host writes an answer. These hold each phone’s internet (IP) address and connection details, so the two phones can connect. The database rules are set so that only the host and that friend can read the request and the answer.</li>
+<li>To find a working route between the phones, each phone also asks Google’s public connection helpers (STUN servers) for its own internet address.</li>
+</ul>
+<p>After that, the phones talk directly to each other, exactly as on Wi-Fi; your nickname, animal, moves and the ready-made chat lines go phone to phone and are never written to the database. When the table closes or you leave, the game deletes the table code, the join request and the throwaway sign-in. If the game is closed suddenly, it deletes those leftovers the next time it goes online, and a table left behind is written over after a day. We do not look at, keep or use any of it. Google processes this information for us under its own terms; see the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<p>Like any internet connection, the friends you connect to can see your phone’s internet address.</p>
+
+<h2>No ads, no purchases, no tracking</h2>
+<p>The game has no ads, no in-app purchases and no analytics or tracking tools. The chips at the poker and blackjack tables are part of the game only: they cannot be bought, won or exchanged for money or anything else.</p>
+
+<h2>Made with AI tools</h2>
+<p>The painted characters, table and screens, and the sounds and music, were made with AI tools before release. The game does not make new content from what you say or do; it only shows ready-made pictures and plays ready-made sounds.</p>
+
+<h2>Children</h2>
+<p>Sore Losers Club is meant for adults and is not directed at children. We do not knowingly collect personal information from children.</p>
+
+<h2>Keeping and deleting information</h2>
+<p>The save on your phone stays until you delete it: “Start again” forgets your record, and uninstalling the game or clearing its storage removes the whole save. We do not keep a copy of internet-play setup information. The game deletes its table code, join request and anonymous sign-in when the table closes or you leave; if the game is closed suddenly, it cleans up the next time it goes online, and an old table can be written over after a day. If you email us, we keep the email until your question is resolved.</p>
+
+<h2>Your choices and requests</h2>
+<p>Email <a href="mailto:useful.llamita@gmail.com">useful.llamita@gmail.com</a> with any privacy question or request. Depending on where you live you may have rights to access, correct or delete personal information, or to complain to a privacy regulator, such as the <a href="https://www.oaic.gov.au/">Office of the Australian Information Commissioner (OAIC)</a>. We hold almost nothing about you: we cannot reach the save on your phone, and nothing from internet play is kept.</p>
+<p>If you are in the UK or the European Economic Area, our legal bases are: providing the game and the multiplayer features you choose to use; your choice to turn internet play on; our legitimate interests in answering support emails and keeping the game working safely; and legal obligations where they apply.</p>
+
+<h2>External services and this website</h2>
+<p>Google and other services may process information in countries outside your own. This website is hosted on GitHub Pages; GitHub may process technical information such as your IP address to provide and secure it. See the <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+
+<h2>Changes to this policy</h2>
+<p>We update this policy when the game changes how it handles information, and change the version and effective date above.</p>
+<p>Questions: <a href="mailto:useful.llamita@gmail.com">useful.llamita@gmail.com</a></p>
+</main>
+</body>
+</html>
